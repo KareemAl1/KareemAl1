@@ -2,7 +2,7 @@
 
 Frontend engineer. I ship React Native features to a live iOS app at CalorAI, and I build 3D and motion-heavy web projects to push my craft. Open to junior frontend and React Native roles
 
-[Portfolio](https://kareemalwan.vercel.app) | [LinkedIn](https://www.linkedin.com/in/kareemalwan) | kareemalwan47@gmail.com
+[Portfolio](https://kareemalwan.com) | [LinkedIn](https://www.linkedin.com/in/kareemalwan) | kareemalwan47@gmail.com
 
 #### New: three sites you can get your hands on
 
